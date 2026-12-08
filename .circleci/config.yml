@@ -3,7 +3,7 @@ version: 2.1
 parameters:
   node_version:
     type: string
-    default: '18.17'
+    default: '18.20'
 
 orbs:
   codecov: codecov/codecov@3.2.4
